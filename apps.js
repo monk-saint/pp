@@ -120,6 +120,14 @@ window.SUSHILA_APPS = [
     "file": "mofi.html"
   },
   {
+    "name": "Nonogram: Logic Pic Puzzle",
+    "kind": "android",
+    "package": "",
+    "store": "",
+    "policy": "https://monk-saint.github.io/pp/nonogram-logic-pic-puzzle.html",
+    "file": "nonogram-logic-pic-puzzle.html"
+  },
+  {
     "name": "PingLater: Share Reminder",
     "kind": "android",
     "package": "app.redbanana.pinglater",
