@@ -34,8 +34,8 @@ window.SUSHILA_APPS = [
   {
     "name": "EMI Calculator: Loan & Prepay",
     "kind": "android",
-    "package": "",
-    "store": "",
+    "package": "com.emi.prepay.calculator",
+    "store": "https://play.google.com/store/apps/details?id=com.emi.prepay.calculator",
     "policy": "https://monk-saint.github.io/pp/emi-calculator.html",
     "file": "emi-calculator.html"
   },
