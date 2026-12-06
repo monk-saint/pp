@@ -104,6 +104,14 @@ window.SUSHILA_APPS = [
     "file": "image-to-pdf.html"
   },
   {
+    "name": "Income Tax Calculator 2026-27",
+    "kind": "android",
+    "package": "com.incometax.oldnewcalculator",
+    "store": "https://play.google.com/store/apps/details?id=com.incometax.oldnewcalculator",
+    "policy": "https://monk-saint.github.io/pp/income-tax-calculator.html",
+    "file": "income-tax-calculator.html"
+  },
+  {
     "name": "Merge Tiles",
     "kind": "android",
     "package": "app.autoapp.tilemerge",
