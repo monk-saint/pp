@@ -40,28 +40,12 @@ window.SUSHILA_APPS = [
     "file": "emi-calculator.html"
   },
   {
-    "name": "File Info",
-    "kind": "extension",
-    "package": "mjddfbocnhlabkjnggpcpaecchngebgk",
-    "store": "https://chromewebstore.google.com/detail/mjddfbocnhlabkjnggpcpaecchngebgk",
-    "policy": "https://monk-saint.github.io/pp/file-info.html",
-    "file": "file-info.html"
-  },
-  {
     "name": "Flashlight",
     "kind": "android",
     "package": "com.flashlight.screenlight.sos",
     "store": "https://play.google.com/store/apps/details?id=com.flashlight.screenlight.sos",
     "policy": "https://monk-saint.github.io/pp/flashlight.html",
     "file": "flashlight.html"
-  },
-  {
-    "name": "FormatKit",
-    "kind": "extension",
-    "package": "",
-    "store": "",
-    "policy": "https://monk-saint.github.io/pp/formatkit.html",
-    "file": "formatkit.html"
   },
   {
     "name": "Future Alarm",
@@ -166,14 +150,6 @@ window.SUSHILA_APPS = [
     "store": "https://play.google.com/store/apps/details?id=com.simpleqr.scanandcreate",
     "policy": "https://monk-saint.github.io/pp/qr-scanner.html",
     "file": "qr-scanner.html"
-  },
-  {
-    "name": "UTC Clock Pro",
-    "kind": "extension",
-    "package": "",
-    "store": "",
-    "policy": "https://monk-saint.github.io/pp/utc-clock-pro.html",
-    "file": "utc-clock-pro.html"
   },
   {
     "name": "Waro: Warranty & Service Track",

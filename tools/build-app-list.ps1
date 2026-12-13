@@ -21,9 +21,6 @@ $catalog = [ordered]@{
   "tile-merge.html" = @("Merge Tiles", "app.autoapp.tilemerge", "android")
   "warranty-reminder.html" = @("Waro: Warranty & Service Track", "app.redbanana.warrantyservicetracker", "android")
   "pinglater.html" = @("PingLater: Share Reminder", "app.redbanana.pinglater", "android")
-  "file-info.html" = @("File Info", "mjddfbocnhlabkjnggpcpaecchngebgk", "extension")
-  "formatkit.html" = @("FormatKit", "", "extension")
-  "utc-clock-pro.html" = @("UTC Clock Pro", "", "extension")
 }
 function Esc([string]$value) {
   return ($value -replace "&", "&amp;" -replace "<", "&lt;" -replace '"', "&quot;")
@@ -97,27 +94,21 @@ $index = [IO.File]::ReadAllText($indexPath)
 $replacement = @'
       <h2>Android apps</h2>
       <ul id="android-apps" class="list"></ul>
-      <h2>Chrome extensions</h2>
-      <ul id="extension-apps" class="list"></ul>
       <script src="apps.js"></script>
       <script>
         const apps = window.SUSHILA_APPS || [];
-        function fill(id, kind) {
-          const list = document.getElementById(id);
-          for (const app of apps.filter((item) => item.kind === kind)) {
-            const item = document.createElement("li");
-            const link = document.createElement("a");
-            link.href = app.file;
-            link.textContent = app.name;
-            const meta = document.createElement("p");
-            meta.className = "meta";
-            meta.textContent = app.kind === "extension" ? "Chrome extension" : app.package;
-            item.append(link, meta);
-            list.append(item);
-          }
+        const list = document.getElementById("android-apps");
+        for (const app of apps.filter((item) => item.kind === "android")) {
+          const item = document.createElement("li");
+          const link = document.createElement("a");
+          link.href = app.file;
+          link.textContent = app.name;
+          const meta = document.createElement("p");
+          meta.className = "meta";
+          meta.textContent = app.package;
+          item.append(link, meta);
+          list.append(item);
         }
-        fill("android-apps", "android");
-        fill("extension-apps", "extension");
       </script>
 
       <h2>Contact</h2>
