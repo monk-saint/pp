@@ -128,6 +128,14 @@ window.SUSHILA_APPS = [
     "file": "nonogram-logic-pic-puzzle.html"
   },
   {
+    "name": "PartySpin – Party Games & Random Picker",
+    "kind": "android",
+    "package": "com.partyspin.partygames",
+    "store": "https://play.google.com/store/apps/details?id=com.partyspin.partygames",
+    "policy": "https://monk-saint.github.io/pp/partyspin.html",
+    "file": "partyspin.html"
+  },
+  {
     "name": "PingLater: Share Reminder",
     "kind": "android",
     "package": "app.redbanana.pinglater",
